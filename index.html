@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOCKTRACE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>BLOCKTRACE</h1>
+            <nav>
+                <a href="#" class="nav-item" data-panel="panel-pdf">PDF</a>
+                <a href="#" class="nav-item" data-panel="panel-casos-reales">Casos reales</a>
+                <a href="#" class="nav-item" data-panel="panel-chatbot">Chatbot</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo de BLOCKTRACE" class="logo">
+            </div>
+            <section id="introduccion">
+                <h2>Trazabilidad y Blockchain: Un Futuro Conectado</h2>
+                <p>La trazabilidad es la capacidad de seguir el rastro de un producto, un alimento o cualquier elemento a través de todas las etapas de su producción, procesamiento y distribución. En un mundo cada vez más globalizado, asegurar la procedencia y calidad de lo que consumimos es de vital importancia.</p>
+                <p>Aquí es donde entra en juego la tecnología blockchain. Blockchain es una base de datos distribuida y descentralizada que registra transacciones de manera segura y transparente. Cada vez que se añade un nuevo "bloque" de información, este se enlaza al anterior, creando una cadena inmutable y verificable. Aplicada a la trazabilidad, blockchain permite a las empresas y consumidores verificar la autenticidad y el origen de los productos, desde la granja hasta la mesa. Esto no solo genera confianza, sino que también mejora la eficiencia y seguridad de la cadena de suministro.</p>
+            </section>
+        </main>
+
+        <div id="panel-pdf" class="panel hidden">
+            <button class="close-btn">&times;</button>
+            <h3>Descargas sobre Blockchain</h3>
+            <ul>
+                <li><a href="Guia_Blockchain.pdf" download>Guía básica de Blockchain (PDF)</a></li>
+                <li><a href="Aplicaciones_Blockchain.pdf" download>Aplicaciones de Blockchain en la Industria (PDF)</a></li>
+            </ul>
+        </div>
+
+        <div id="panel-casos-reales" class="panel hidden">
+            <button class="close-btn">&times;</button>
+            <h3>Casos reales de Blockchain</h3>
+            <ul>
+                <li><a href="https://www.youtube.com/watch?v=YJiip9CoEfI" target="_blank">Trazabilidad en la industria alimentaria (YouTube)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Fb1vhI8UfyA" target="_blank">Blockchain en la cadena de suministro (YouTube)</a></li>
+            </ul>
+        </div>
+
+        <div id="panel-chatbot" class="panel hidden">
+            <button class="close-btn">&times;</button>
+            <h3>Chat de Trazabilidad</h3>
+            <div class="chatbot-messages">
+                <div class="message bot-message">Hola, soy el chatbot de BLOCKTRACE. ¿En qué puedo ayudarte hoy con la trazabilidad o blockchain?</div>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Escribe tu pregunta...">
+                <button id="chatbot-send-btn" class="chatbot-send-btn">Enviar</button>
+            </div>
+        </div>
+
+    </div>
+
+    <audio id="background-music" src="musica.mp3" loop controls></audio>
+    <script src="script.js"></script>
+</body>
+</html>

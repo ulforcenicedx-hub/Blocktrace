@@ -1,0 +1,232 @@
+/* Importamos una fuente limpia de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Estilos generales de la página */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    width: 100%;
+}
+
+h1 {
+    font-size: 3.5em;
+    color: #2c3e50;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+}
+
+/* Estilos de la navegación */
+nav {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: 700;
+    margin: 10px 15px;
+    padding: 10px 15px;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-item:hover {
+    background-color: #3498db;
+    color: #fff;
+}
+
+/* Estilos del contenido principal */
+main {
+    padding: 20px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+}
+
+.logo-container {
+    width: 2000px;
+    text-align: center;
+}
+
+.logo {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    margin-bottom: 10px;
+}
+
+#introduccion {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #34495e;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    text-align: left;
+}
+
+/* Estilos de los paneles (PDF, Casos reales y Chatbot) */
+.panel {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 80%;
+    max-width: 500px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.panel.hidden {
+    display: none;
+}
+
+.panel h3 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.panel li {
+    margin-bottom: 10px;
+}
+
+.panel a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: 700;
+    display: block;
+    padding: 10px;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.panel a:hover {
+    background-color: #bdc3c7;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2em;
+    font-weight: bold;
+    color: #aaa;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #e74c3c;
+}
+
+/* Estilos específicos para el chatbot */
+.chatbot-messages {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-size: 0.9em;
+}
+
+.user-message {
+    background-color: #3498db;
+    color: #fff;
+    align-self: flex-end;
+}
+
+.bot-message {
+    background-color: #ecf0f1;
+    color: #333;
+    align-self: flex-start;
+    transition: all 0.5s ease-in-out;
+}
+
+.chatbot-input-container {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+.chatbot-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.chatbot-send-btn {
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.chatbot-send-btn:hover {
+    background-color: #2980b9;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
